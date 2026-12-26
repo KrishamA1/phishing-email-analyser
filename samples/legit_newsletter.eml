@@ -1,0 +1,37 @@
+Authentication-Results: mx.apana.example; spf=pass
+ smtp.mailfrom=apana.example; dkim=pass header.d=apana.example; dmarc=pass
+ header.from=apana.example
+Received: from mail.sender.example (mail.sender.example [10.20.0.5]) by
+ mx.apana.example with ESMTPS id 4XyZ; Mon, 21 Dec 2026 08:14:03 +0000
+Return-Path: <news@apana.example>
+From: "Apana Ltd" <news@apana.example>
+To: Alex Morgan <alex.morgan@apana.example>
+Subject: Apana Ltd - December staff newsletter
+Date: Mon, 21 Dec 2026 08:14:03 +0000
+Message-ID: <1212024243@sender.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0952410742490432481=="
+
+--===============0952410742490432481==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Alex,
+
+Here is this month's news: the office closes on 24 December and reopens on 2 =
+January. Read more at https://www.apana.example/news
+
+Have a lovely break!
+
+--===============0952410742490432481==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi Alex,</p><p>The office closes on 24 December and reopens on
+2 January. <a href=3D"https://www.apana.example/news">Read more on the intran=
+et</a>.</p>
+<p>Have a lovely break!</p></body></html>
+
+--===============0952410742490432481==--

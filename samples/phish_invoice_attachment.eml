@@ -1,0 +1,36 @@
+Authentication-Results: mx.apana.example; spf=softfail
+ smtp.mailfrom=supplier-invoices.example; dkim=pass
+ header.d=supplier-invoices.example; dmarc=none
+Received: from mail.sender.example (mail.sender.example [198.51.100.23]) by
+ mx.apana.example with ESMTPS id 4XyZ; Mon, 21 Dec 2026 08:14:03 +0000
+From: "billing@apana.example" <accounts@supplier-invoices.example>
+To: Alex Morgan <alex.morgan@apana.example>
+Subject: URGENT: Final notice - unpaid invoice #8842
+Date: Mon, 21 Dec 2026 08:14:03 +0000
+Message-ID: <1218786126@sender.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3699563851153858100=="
+
+--===============3699563851153858100==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Please find attached the final notice for invoice #8842. Payment must be made=
+ immediately to avoid legal action.
+
+You can also view it online: https://bit.ly/3xAmPle
+
+Accounts Payable
+
+--===============3699563851153858100==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_8842.pdf.exe"
+MIME-Version: 1.0
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHNhbXBsZSBmaWxlIHVzZWQgdG8gdGVzdCB0aGUgYW5hbHlzZXIu
+Cg==
+
+--===============3699563851153858100==--

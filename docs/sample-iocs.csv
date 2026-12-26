@@ -1,0 +1,5 @@
+email_file,type,value_defanged,extra
+samples/phish_password_expiry.eml,sender,no-reply@micros0ft-support[.]example,
+samples/phish_password_expiry.eml,url,hxxp://login[.]micros0ft-support[.]example/verify?u=alex,
+samples/phish_password_expiry.eml,domain,login[.]micros0ft-support[.]example,
+samples/phish_password_expiry.eml,ip,203[.]0[.]113[.]66,

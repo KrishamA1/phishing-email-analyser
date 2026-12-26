@@ -1,0 +1,19 @@
+Authentication-Results: mx.apana.example; spf=fail smtp.mailfrom=paypal.com;
+ dkim=fail header.d=paypal.com; dmarc=fail header.from=paypal.com
+Received: from mail.sender.example (mail.sender.example [192.0.2.150]) by
+ mx.apana.example with ESMTPS id 4XyZ; Mon, 21 Dec 2026 08:14:03 +0000
+From: "PayPal" <service@paypal.com>
+To: Alex Morgan <alex.morgan@apana.example>
+Subject: Unusual sign-in activity on your account
+Date: Mon, 21 Dec 2026 08:14:03 +0000
+Message-ID: <121952179@sender.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear customer,
+
+We noticed unusual sign-in activity. Please confirm your details and re-enter=
+ your card details here: https://www.paypal.com@203.0.113.5/secure
+
+Or use our backup server: http://192.0.2.10/paypal/login

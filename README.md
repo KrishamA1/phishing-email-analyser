@@ -2,7 +2,7 @@
 
 **Give it a suspicious email and it tells you, in plain English, whether it's likely to be phishing and exactly why. It does this without ever clicking a link or opening an attachment.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) ![Tests](https://img.shields.io/badge/tests-37%20passing-2e7d32) ![SPF DKIM DMARC](https://img.shields.io/badge/checks-SPF%20%C2%B7%20DKIM%20%C2%B7%20DMARC-0e5e54)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) [![tests](https://github.com/KrishamA1/phishing-email-analyser/actions/workflows/tests.yml/badge.svg)](https://github.com/KrishamA1/phishing-email-analyser/actions/workflows/tests.yml) ![SPF DKIM DMARC](https://img.shields.io/badge/checks-SPF%20%C2%B7%20DKIM%20%C2%B7%20DMARC-0e5e54)
 
 ![HTML report](docs/report-screenshot.png)
 
